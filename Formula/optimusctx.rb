@@ -9,31 +9,31 @@
 class Optimusctx < Formula
   desc "Local-first runtime that builds and maintains persistent repository context for coding agents."
   homepage "https://github.com/NicoMoralesDev/optimusctx"
-  version "1.3.8"
+  version "1.3.9"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.8/optimusctx_1.3.8_darwin_amd64.tar.gz"
-      sha256 "607930f92bf03d7fa4f318ba39e29cfd6dd83775fc4f7a21e81fbefa210dc03c"
+      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.9/optimusctx_1.3.9_darwin_amd64.tar.gz"
+      sha256 "5e436fce128cd067d8e2a3a4eb3bd2f190a1cc075a3fef551dac98765b9c28f2"
     end
 
     on_arm do
-      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.8/optimusctx_1.3.8_darwin_arm64.tar.gz"
-      sha256 "67fb927d0e45dcc286b5f85acf4e2b6a3dba6e23f4178ebe2355fd987861269f"
+      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.9/optimusctx_1.3.9_darwin_arm64.tar.gz"
+      sha256 "848c7ff0f12a230aca8f3bffdb3cefc0781dbd14e7b007e80117fb9d6efb5d04"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.8/optimusctx_1.3.8_linux_amd64.tar.gz"
-      sha256 "f59d472eb14720f3379fcce01ab2f8e9b81f788341cd2cfc6c213b3de1f6eb19"
+      url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.9/optimusctx_1.3.9_linux_amd64.tar.gz"
+      sha256 "296c98c407c0d40d34222e9966242c70c3c99ad2694229175962303467c019ef"
     end
 
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.8/optimusctx_1.3.8_linux_arm64.tar.gz"
-        sha256 "2852ccf81407b350565270a12af663e4f9d28b760396b8c1a27f3322b6239358"
+        url "https://github.com/NicoMoralesDev/optimusctx/releases/download/v1.3.9/optimusctx_1.3.9_linux_arm64.tar.gz"
+        sha256 "6728af42118ca73ece5bf21fc974d2378665b1cbbc761019e77e3608a0b1bb73"
       end
     end
   end
